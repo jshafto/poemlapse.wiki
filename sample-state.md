@@ -98,7 +98,7 @@
     username: "demo",
     id: 118,
   },
-  csrf: <csrf token>,
+  csrf: '<csrf token>',
   ui: {
     autosaved: true,
   },
