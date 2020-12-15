@@ -1,3 +1,5 @@
+# State shape
+```javascript
 {
   entities: {
     drafts: {
@@ -104,3 +106,4 @@
     load: 'Draft not found'
   }
 }
+```
